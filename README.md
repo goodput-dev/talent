@@ -13,7 +13,8 @@ Everyone listed here has had at least one pull request merged in a public [goodp
 <!-- directory:start -->
 | | Who | What they do | Availability | Areas | Merged PRs |
 |---|---|---|---|---|---|
-| <img src="https://github.com/Mahdere2.png?size=96" width="40" height="40" alt="Mahdere2"> | [Mahdere](people/mahdere2.md) · [@Mahdere2](https://github.com/Mahdere2) | Offline tests for LLM prompts and cross-platform CLI fixes | Open to offers · collaboration · remote | TypeScript, Python, regression testing, developer tools | [2](https://github.com/search?q=org%3Agoodput-dev+is%3Apublic+is%3Apr+is%3Amerged+author%3AMahdere2&type=pullrequests) |
+| <img src="https://github.com/Mahdere2.png?size=96" width="40" height="40" alt="Mahdere2"> | [Mahdere](people/mahdere2.md) · [@Mahdere2](https://github.com/Mahdere2) | Offline tests for LLM prompts and cross-platform CLI fixes | Open to offers · collaboration · remote | TypeScript, Python, regression testing, developer tools | [3](https://github.com/search?q=org%3Agoodput-dev+is%3Apublic+is%3Apr+is%3Amerged+author%3AMahdere2&type=pullrequests) |
+| <img src="https://github.com/Thauma109.png?size=96" width="40" height="40" alt="Thauma109"> | [Thauma](people/thauma109.md) · [@Thauma109](https://github.com/Thauma109) | LLM tooling, Rust testing, and local AI desktop apps | Open to offers · collaboration, part-time, contract · remote | Rust, TypeScript, Python, AI agents, LLM testing, macOS desktop apps | [2](https://github.com/search?q=org%3Agoodput-dev+is%3Apublic+is%3Apr+is%3Amerged+author%3AThauma109&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
